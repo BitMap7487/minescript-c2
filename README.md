@@ -1,12 +1,20 @@
-# 🎮 Minescript C2 (Command & Control)
+<p align="center">
+  <img src="assets/demo.svg" width="848" alt="Minescript C2 dashboard starting a script, chatting, showing the inventory and stopping everything, with a pixel art dachshund on top">
+</p>
 
-**Minescript C2** is a powerful, web-based dashboard for [Minescript](https://www.google.com/search?q=https://github.com/Minescript/minescript) that allows you to control your Minecraft automation scripts remotely.
+**Minescript C2** is a powerful, web-based dashboard for [Minescript](https://github.com/Minescript/minescript) that allows you to control your Minecraft automation scripts remotely.
 
-It features a modern "Command and Control" interface with live chat, real-time inventory monitoring, and one-click script execution—all from your browser.
+> [!WARNING]
+> There is no password on the dashboard or the relay, and they listen on all network interfaces. Anyone who can reach those ports can control your Minecraft client. Use it on a network you trust, and don't expose it to the internet.
 
-## ✨ Features
+## <img src="assets/title-features.svg" width="848" alt="Features">
 
-  * **Two Operating Modes:**
+<img src="assets/features.svg" width="848" alt="Script manager, Live chat, Inventory, Emergency stop, Two modes, Self-contained">
+
+<details>
+<summary>All features in detail</summary>
+
+* **Two Operating Modes:**
       * **🏠 Internal Mode:** Hosts the dashboard directly from your Minecraft client (localhost).
       * **☁️ External Mode:** Connects to a remote relay server, allowing you to control your player from anywhere (e.g., via ngrok or a VPS).
   * **📂 Script Manager:** Automatically detects and loads Python scripts from your `scripts/` folder.
@@ -15,7 +23,9 @@ It features a modern "Command and Control" interface with live chat, real-time i
   * **🛑 Emergency Stop:** Kill all running automation jobs instantly.
   * **📦 Auto-Dependency Management:** Self-contained `lib/` folder installation.
 
-## 📦 Installation
+</details>
+
+## <img src="assets/title-install.svg" width="848" alt="Install">
 
 1.  **Download the Code:** Clone this repository or download the source code.
 
@@ -28,7 +38,7 @@ It features a modern "Command and Control" interface with live chat, real-time i
 
     *Note: The dashboard is self-contained. It installs dependencies locally so you don't need to mess with your global Python environment.*
 
-## 🚀 Usage
+## <img src="assets/title-run.svg" width="848" alt="Run it">
 
 ### Option 1: Internal Mode (Localhost)
 
@@ -71,7 +81,7 @@ Best for controlling your account remotely or sharing access.
     ```
 3.  Open `http://localhost:3000` (or your relay URL) to control your Minecraft client.
 
-## 📂 Project Structure
+## <img src="assets/title-layout.svg" width="848" alt="Layout">
 
 ```text
 minescript-c2/
@@ -87,7 +97,7 @@ minescript-c2/
     └── ...
 ```
 
-## 🛠️ Creating Custom Scripts
+## <img src="assets/title-scripts.svg" width="848" alt="Your scripts">
 
 Add any `.py` file to the `scripts/` folder. It must have a `run(stop_event)` function.
 
@@ -111,6 +121,10 @@ def run(stop_event):
     minescript.echo("Job stopped.")
 ```
 
-## 🤝 Contributing
+## <img src="assets/title-contribute.svg" width="848" alt="Contributing">
 
 Feel free to submit issues or pull requests.
+
+<p align="center">
+  <a href="https://github.com/BitMap7487"><img src="assets/footer.svg" width="360" alt="More on my profile"></a>
+</p>
